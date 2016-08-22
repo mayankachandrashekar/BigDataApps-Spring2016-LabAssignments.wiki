@@ -1,2 +1,2 @@
-![](https://www.dropbox.com/s/bqipjxnad9gcf71/Task%20Assingment.JPG)Welcome to the BigDataApps-Spring2016-LabAssignments wiki!
+Welcome to the BigDataApps-Spring2016-LabAssignments wiki!
 ![](https://www.nasa.gov/sites/default/files/styles/image_card_4x3_ratio/public/thumbnails/image/leisa_christmas_false_color.png?itok=Jxf0IlS4)
