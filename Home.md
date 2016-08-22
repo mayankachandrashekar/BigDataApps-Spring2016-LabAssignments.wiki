@@ -1,1 +1,2 @@
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj77ffF89XOAhUK5CYKHSWxCiQQjRwIBw&url=https%3A%2F%2Fwww.nasa.gov%2Fmission_pages%2Fnewhorizons%2Fimages%2F&psig=AFQjCNH7uDWbrwgdrBzX9fyv0bZAHBJQLg&ust=1471985527797760)Welcome to the BigDataApps-Spring2016-LabAssignments wiki!
+Welcome to the BigDataApps-Spring2016-LabAssignments wiki!
+![](https://www.nasa.gov/sites/default/files/styles/image_card_4x3_ratio/public/thumbnails/image/leisa_christmas_false_color.png?itok=Jxf0IlS4)
